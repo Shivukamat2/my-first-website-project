@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seviyan Kheer</title>
+    <link rel="stylesheet" href="styles1.css">
+    
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #f9f9f9;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 1.5em 0;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        main {
+            margin: 2em auto;
+            max-width: 800px;
+            background: #292929;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding: 1.5em;
+        }
+
+        h2 {
+            color: #f4b41a;
+            border-bottom: 2px solid #f4b41a;
+            display: inline-block;
+            margin-bottom: 1em;
+        }
+
+        .recipe-item {
+            margin-bottom: 2em;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .recipe-item:hover {
+            transform: scale(1.02);
+            background-color: #3a3a3a;
+        }
+
+        .recipe-item h3 {
+            color: #81c784;
+            margin-bottom: 0.5em;
+        }
+
+        .ingredients, .steps {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients li, .steps li {
+            background-color: #3a3a3a;
+            padding: 0.8em;
+            margin: 0.5em 0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .ingredients li:hover, .steps li:hover {
+            background-color: #4caf50;
+            color: #1a1a1a;
+        }
+
+        .ingredients li::before {
+            content: "✔";
+            color: #4caf50;
+            margin-right: 1em;
+        }
+
+        iframe {
+            display: block;
+            margin: 2em auto;
+            width: 100%;
+            max-width: 720px;
+            height: 405px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            background: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+            font-size: 0.9em;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 2em;
+        }
+
+        .back-link a {
+            text-decoration: none;
+            color: #f4b41a;
+            font-weight: bold;
+            border: 1px solid #f4b41a;
+            padding: 0.5em 1em;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .back-link a:hover {
+            background-color: #f4b41a;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Seviyan Kheer
+    </header>
+
+    <main>
+        <h2>Seviyan Kheer Recipe</h2>
+
+        <div class="recipe-item">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+                <li>Vermicelli (Seviyan) - 1 cup</li>
+                <li>Full-fat Milk - 1 liter</li>
+                <li>Sugar - 1/2 cup (adjust to taste)</li>
+                <li>Ghee - 2 tbsp</li>
+                <li>Cardamom Powder - 1/2 tsp</li>
+                <li>Chopped Nuts (Almonds, Cashews, Pistachios) - 2 tbsp</li>
+                <li>Raisins - 1 tbsp</li>
+                <li>Saffron Strands - a pinch (optional)</li>
+            </ul>
+        </div>
+
+        <div class="recipe-item">
+            <h3>Steps to Prepare Seviyan Kheer</h3>
+            <ul class="steps">
+                <li>Heat ghee in a pan and roast the vermicelli until golden brown. Keep aside.</li>
+                <li>In a heavy-bottomed pan, bring the milk to a boil and simmer it for 5-7 minutes.</li>
+                <li>Add the roasted vermicelli to the milk and cook on low heat, stirring occasionally.</li>
+                <li>Once the vermicelli is soft and cooked, add sugar and stir until dissolved.</li>
+                <li>Add cardamom powder, chopped nuts, raisins, and saffron strands (if using).</li>
+                <li>Cook for another 5-7 minutes, ensuring the kheer thickens slightly.</li>
+                <li>Remove from heat and let it cool slightly. Serve warm or chilled.</li>
+            </ul>
+        </div>
+
+        <div class="reci">
+            <a href="https://youtu.be/robdcvLUymw" target="_blank">For More Information Click On this button</a>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">Back to Main Page</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2024 Sweet Delights. Crafted with love.
+    </footer>
+</body>
+</html>

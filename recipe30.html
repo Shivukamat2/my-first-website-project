@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Thali</title>
+    <link rel="stylesheet" href="styles1.css">
+    
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #f9f9f9;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 1.5em 0;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        main {
+            margin: 2em auto;
+            max-width: 800px;
+            background: #292929;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding: 1.5em;
+        }
+
+        h2 {
+            color: #f4b41a;
+            border-bottom: 2px solid #f4b41a;
+            display: inline-block;
+            margin-bottom: 1em;
+        }
+
+        .recipe-item {
+            margin-bottom: 2em;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .recipe-item:hover {
+            transform: scale(1.02);
+            background-color: #3a3a3a;
+        }
+
+        .recipe-item h3 {
+            color: #81c784;
+            margin-bottom: 0.5em;
+        }
+
+        .ingredients, .steps {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients li, .steps li {
+            background-color: #3a3a3a;
+            padding: 0.8em;
+            margin: 0.5em 0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .ingredients li:hover, .steps li:hover {
+            background-color: #4caf50;
+            color: #1a1a1a;
+        }
+
+        .ingredients li::before {
+            content: "✔";
+            color: #4caf50;
+            margin-right: 1em;
+        }
+
+        iframe {
+            display: block;
+            margin: 2em auto;
+            width: 100%;
+            max-width: 720px;
+            height: 405px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            background: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+            font-size: 0.9em;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 2em;
+        }
+
+        .back-link a {
+            text-decoration: none;
+            color: #f4b41a;
+            font-weight: bold;
+            border: 1px solid #f4b41a;
+            padding: 0.5em 1em;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .back-link a:hover {
+            background-color: #f4b41a;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Chicken Thali
+    </header>
+
+    <main>
+        <h2>Chicken Thali Recipe</h2>
+
+        <div class="recipe-item">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+                <li>Chicken (cut into pieces) - 500g</li>
+                <li>Onions (finely chopped) - 2</li>
+                <li>Tomatoes (pureed) - 2</li>
+                <li>Ginger-Garlic Paste - 1 tbsp</li>
+                <li>Yogurt - 1/2 cup</li>
+                <li>Turmeric Powder - 1/2 tsp</li>
+                <li>Red Chili Powder - 1 tsp</li>
+                <li>Coriander Powder - 1 tsp</li>
+                <li>Garam Masala - 1 tsp</li>
+                <li>Salt - to taste</li>
+                <li>Fresh Coriander Leaves (chopped) - 1 tbsp</li>
+                <li>Oil - 2 tbsp</li>
+                <li>Rice - 1 cup</li>
+                <li>Dal (Lentils) - 1/2 cup</li>
+                <li>Chapati or Roti - 2</li>
+                <li>Pickle and Curd (for serving)</li>
+            </ul>
+        </div>
+
+        <div class="recipe-item">
+            <h3>Steps to Prepare Chicken Thali</h3>
+            <ul class="steps">
+                <li>In a pan, heat oil and sauté chopped onions until golden brown. Add ginger-garlic paste and cook for a minute.</li>
+                <li>Add pureed tomatoes, turmeric powder, red chili powder, coriander powder, and salt. Cook until the masala is well cooked.</li>
+                <li>Add the chicken pieces, yogurt, and a bit of water. Cook the chicken until tender and the gravy thickens.</li>
+                <li>For the dal, cook the lentils with water and a pinch of turmeric. Season with salt and serve with ghee.</li>
+                <li>For the rice, cook the rice in boiling water and fluff it with a fork once done.</li>
+                <li>For the chapatis, roll out dough balls and cook them on a hot tawa until golden brown.</li>
+                <li>Serve the chicken curry with rice, dal, chapati, pickle, and curd.</li>
+            </ul>
+        </div>
+
+        <div class="reci">
+            <a href="https://youtu.be/WsmZoELzJNA" target="_blank">For More Information Click On this button</a>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">Back to Main Page</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2024 Indian Cuisine. Crafted with care.
+    </footer>
+</body>
+</html>

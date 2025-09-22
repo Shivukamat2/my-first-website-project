@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kesari Recipe</title>
+    <link rel="stylesheet" href="styles1.css">
+    
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #f9f9f9;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 1.5em 0;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        main {
+            margin: 2em auto;
+            max-width: 800px;
+            background: #292929;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding: 1.5em;
+        }
+
+        h2 {
+            color: #f4b41a;
+            border-bottom: 2px solid #f4b41a;
+            display: inline-block;
+            margin-bottom: 1em;
+        }
+
+        .recipe-item {
+            margin-bottom: 2em;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .recipe-item:hover {
+            transform: scale(1.02);
+            background-color: #3a3a3a;
+        }
+
+        .recipe-item h3 {
+            color: #81c784;
+            margin-bottom: 0.5em;
+        }
+
+        .ingredients, .steps {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients li, .steps li {
+            background-color: #3a3a3a;
+            padding: 0.8em;
+            margin: 0.5em 0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .ingredients li:hover, .steps li:hover {
+            background-color: #4caf50;
+            color: #1a1a1a;
+        }
+
+        .ingredients li::before {
+            content: "✔";
+            color: #4caf50;
+            margin-right: 1em;
+        }
+
+        iframe {
+            display: block;
+            margin: 2em auto;
+            width: 100%;
+            max-width: 720px;
+            height: 405px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            background: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+            font-size: 0.9em;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 2em;
+        }
+
+        .back-link a {
+            text-decoration: none;
+            color: #f4b41a;
+            font-weight: bold;
+            border: 1px solid #f4b41a;
+            padding: 0.5em 1em;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .back-link a:hover {
+            background-color: #f4b41a;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         Kesari Recipe
+    </header>
+
+    <main>
+        <h2>Kesari Recipe</h2>
+
+        <div class="recipe-item">
+            <h3>Ingredients for Kesari</h3>
+            <ul class="ingredients">
+                <li>Semolina (Rava) - 1 cup</li>
+                <li>Sugar - 3/4 cup</li>
+                <li>Water - 2 cups</li>
+                <li>Ghee (Clarified Butter) - 1/4 cup</li>
+                <li>Cashews - 10, chopped</li>
+                <li>Raisins - 10</li>
+                <li>Saffron Strands - a few</li>
+                <li>Cardamom Powder - 1/2 tsp</li>
+                <li>Yellow Food Color - a pinch (optional)</li>
+                <li>Salt - a pinch</li>
+            </ul>
+        </div>
+
+        <div class="recipe-item">
+            <h3>Steps to Prepare Kesari</h3>
+            <ul class="steps">
+                <li>Soak the saffron strands in 2 tbsp of warm water and set aside.</li>
+                <li>In a large pan, heat 2 tablespoons of ghee. Add cashews and raisins, and fry until they turn golden brown. Remove them and set them aside.</li>
+                <li>In the same pan, add the remaining ghee and heat it over medium flame. Add the semolina (rava) and roast it until it turns golden brown and aromatic, stirring continuously to avoid burning.</li>
+                <li>In a separate saucepan, bring 2 cups of water to a boil. Add the sugar and a pinch of salt, and stir until the sugar dissolves completely.</li>
+                <li>Slowly pour the boiling sugar-water mixture into the roasted semolina while stirring to avoid lumps.</li>
+                <li>Add the saffron water, cardamom powder, and yellow food color (if using). Mix well and cook for 5-7 minutes until the semolina absorbs the water and the mixture thickens to a pudding-like consistency.</li>
+                <li>Once the Kesari is cooked, garnish with the fried cashews and raisins.</li>
+                <li>Serve hot or warm and enjoy this delicious South Indian dessert!</li>
+            </ul>
+        </div>
+
+        <div class="reci">
+            <a href="https://youtu.be/nZ3dA1m-guA" target="_blank">For More Information Click On this button</a>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">Back to Main Page</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2024 Indian Desserts. Crafted with care.
+    </footer>
+</body>
+</html>

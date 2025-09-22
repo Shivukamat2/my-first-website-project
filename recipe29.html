@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paneer Paratha</title>
+    <link rel="stylesheet" href="styles1.css">
+    
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #f9f9f9;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 1.5em 0;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        main {
+            margin: 2em auto;
+            max-width: 800px;
+            background: #292929;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding: 1.5em;
+        }
+
+        h2 {
+            color: #f4b41a;
+            border-bottom: 2px solid #f4b41a;
+            display: inline-block;
+            margin-bottom: 1em;
+        }
+
+        .recipe-item {
+            margin-bottom: 2em;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .recipe-item:hover {
+            transform: scale(1.02);
+            background-color: #3a3a3a;
+        }
+
+        .recipe-item h3 {
+            color: #81c784;
+            margin-bottom: 0.5em;
+        }
+
+        .ingredients, .steps {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients li, .steps li {
+            background-color: #3a3a3a;
+            padding: 0.8em;
+            margin: 0.5em 0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .ingredients li:hover, .steps li:hover {
+            background-color: #4caf50;
+            color: #1a1a1a;
+        }
+
+        .ingredients li::before {
+            content: "✔";
+            color: #4caf50;
+            margin-right: 1em;
+        }
+
+        iframe {
+            display: block;
+            margin: 2em auto;
+            width: 100%;
+            max-width: 720px;
+            height: 405px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            background: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+            font-size: 0.9em;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 2em;
+        }
+
+        .back-link a {
+            text-decoration: none;
+            color: #f4b41a;
+            font-weight: bold;
+            border: 1px solid #f4b41a;
+            padding: 0.5em 1em;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .back-link a:hover {
+            background-color: #f4b41a;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Paneer Paratha
+    </header>
+
+    <main>
+        <h2>Paneer Paratha Recipe</h2>
+
+        <div class="recipe-item">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+                <li>Wheat Flour - 2 cups</li>
+                <li>Grated Paneer (Cottage Cheese) - 1 cup</li>
+                <li>Finely Chopped Onion - 1 small</li>
+                <li>Chopped Green Chilies - 1-2</li>
+                <li>Chopped Coriander Leaves - 2 tbsp</li>
+                <li>Garam Masala - 1/2 tsp</li>
+                <li>Red Chili Powder - 1/2 tsp</li>
+                <li>Salt - to taste</li>
+                <li>Water - as needed (for kneading dough)</li>
+                <li>Ghee or Oil - for cooking</li>
+            </ul>
+        </div>
+
+        <div class="recipe-item">
+            <h3>Steps to Prepare Paneer Paratha</h3>
+            <ul class="steps">
+                <li>In a mixing bowl, combine wheat flour and water to knead a soft dough. Cover and let it rest for 20 minutes.</li>
+                <li>In another bowl, mix grated paneer, onion, green chilies, coriander leaves, garam masala, red chili powder, and salt to prepare the stuffing.</li>
+                <li>Divide the dough into equal-sized balls and roll out each ball into a small circle.</li>
+                <li>Place the paneer stuffing in the center, fold the edges to seal, and gently roll it out into a paratha.</li>
+                <li>Heat a tawa or skillet and cook the paratha on both sides with ghee or oil until golden brown.</li>
+                <li>Repeat the process for the remaining dough and stuffing.</li>
+                <li>Serve hot with yogurt, pickle, or green chutney.</li>
+            </ul>
+        </div>
+
+        <div class="reci">
+            <a href="https://youtu.be/mS8uOQh-ue8" target="_blank">For More Information Click On this button</a>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">Back to Main Page</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2024 North Indian Delights. Crafted with love.
+    </footer>
+</body>
+</html>

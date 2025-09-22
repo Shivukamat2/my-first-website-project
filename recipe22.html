@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biryani With Kabab</title>
+    <link rel="stylesheet" href="styles1.css">
+    
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #f9f9f9;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 1.5em 0;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        main {
+            margin: 2em auto;
+            max-width: 800px;
+            background: #292929;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding: 1.5em;
+        }
+
+        h2 {
+            color: #f4b41a;
+            border-bottom: 2px solid #f4b41a;
+            display: inline-block;
+            margin-bottom: 1em;
+        }
+
+        .recipe-item {
+            margin-bottom: 2em;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .recipe-item:hover {
+            transform: scale(1.02);
+            background-color: #3a3a3a;
+        }
+
+        .recipe-item h3 {
+            color: #81c784;
+            margin-bottom: 0.5em;
+        }
+
+        .ingredients, .steps {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients li, .steps li {
+            background-color: #3a3a3a;
+            padding: 0.8em;
+            margin: 0.5em 0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .ingredients li:hover, .steps li:hover {
+            background-color: #4caf50;
+            color: #1a1a1a;
+        }
+
+        .ingredients li::before {
+            content: "✔";
+            color: #4caf50;
+            margin-right: 1em;
+        }
+
+        iframe {
+            display: block;
+            margin: 2em auto;
+            width: 100%;
+            max-width: 720px;
+            height: 405px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            background: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+            font-size: 0.9em;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 2em;
+        }
+
+        .back-link a {
+            text-decoration: none;
+            color: #f4b41a;
+            font-weight: bold;
+            border: 1px solid #f4b41a;
+            padding: 0.5em 1em;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .back-link a:hover {
+            background-color: #f4b41a;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         Biryani With Kabab
+    </header>
+
+    <main>
+        <h2>Biryani With Kabab Recipe</h2>
+
+        <div class="recipe-item">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+                <li>Basmati Rice - 2 cups (soaked)</li>
+                <li>Chicken - 500g (marinated)</li>
+                <li>Yogurt - 1/2 cup</li>
+                <li>Onions - 2 large, sliced</li>
+                <li>Tomatoes - 2, chopped</li>
+                <li>Ginger-Garlic Paste - 2 tbsp</li>
+                <li>Biryani Masala - 2 tbsp</li>
+                <li>Saffron - a pinch (soaked in warm milk)</li>
+                <li>Mint and Coriander Leaves - a handful</li>
+                <li>Oil or Ghee - 3 tbsp</li>
+                <li>Skewered Chicken Kababs - 10 pieces</li>
+                <li>Salt - to taste</li>
+                <li>Water - as required</li>
+            </ul>
+        </div>
+
+        <div class="recipe-item">
+            <h3>Steps to Prepare Biryani With Kabab</h3>
+            <ul class="steps">
+                <li>Marinate the chicken for kababs with yogurt, ginger-garlic paste, and spices. Grill until golden.</li>
+                <li>In a pot, heat oil or ghee and fry the onions until golden brown. Remove half for garnish.</li>
+                <li>Add ginger-garlic paste and sauté until aromatic. Add chopped tomatoes and cook until soft.</li>
+                <li>Stir in the chicken, biryani masala, and salt. Cook until the chicken is tender.</li>
+                <li>Boil the soaked rice in salted water until 70% cooked. Drain and set aside.</li>
+                <li>Layer the chicken mixture, rice, fried onions, mint, and coriander in a pot.</li>
+                <li>Drizzle saffron milk over the layers. Cover and cook on low heat for 20-25 minutes (dum).</li>
+                <li>Serve the biryani hot, topped with grilled chicken kababs and garnished with fresh herbs.</li>
+            </ul>
+        </div>
+
+        <div class="reci">
+            <a href="https://www.youtube.com/shorts/hRX_KJqX73Y?feature=share" target="_blank">For More Information Click On this button</a>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">Back to Main Page</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2024 Global Cuisine Recipes. Crafted with care.
+    </footer>
+</body>
+</html>

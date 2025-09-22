@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rice Sambar</title>
+    <link rel="stylesheet" href="styles1.css">
+    
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #f9f9f9;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 1.5em 0;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        main {
+            margin: 2em auto;
+            max-width: 800px;
+            background: #292929;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding: 1.5em;
+        }
+
+        h2 {
+            color: #f4b41a;
+            border-bottom: 2px solid #f4b41a;
+            display: inline-block;
+            margin-bottom: 1em;
+        }
+
+        .recipe-item {
+            margin-bottom: 2em;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .recipe-item:hover {
+            transform: scale(1.02);
+            background-color: #3a3a3a;
+        }
+
+        .recipe-item h3 {
+            color: #81c784;
+            margin-bottom: 0.5em;
+        }
+
+        .ingredients, .steps {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients li, .steps li {
+            background-color: #3a3a3a;
+            padding: 0.8em;
+            margin: 0.5em 0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .ingredients li:hover, .steps li:hover {
+            background-color: #4caf50;
+            color: #1a1a1a;
+        }
+
+        .ingredients li::before {
+            content: "✔";
+            color: #4caf50;
+            margin-right: 1em;
+        }
+
+        iframe {
+            display: block;
+            margin: 2em auto;
+            width: 100%;
+            max-width: 720px;
+            height: 405px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            background: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+            font-size: 0.9em;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 2em;
+        }
+
+        .back-link a {
+            text-decoration: none;
+            color: #f4b41a;
+            font-weight: bold;
+            border: 1px solid #f4b41a;
+            padding: 0.5em 1em;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .back-link a:hover {
+            background-color: #f4b41a;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         Rice Sambar
+    </header>
+
+    <main>
+        <h2>Rice Sambar Recipe</h2>
+
+        <div class="recipe-item">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+                <li>Rice - 1 cup</li>
+                <li>Toor Dal (Pigeon Peas) - 1/2 cup</li>
+                <li>Onion - 1, chopped</li>
+                <li>Tomato - 1, chopped</li>
+                <li>Carrot - 1, chopped</li>
+                <li>Potato - 1, chopped</li>
+                <li>Green Beans - 1/2 cup</li>
+                <li>Sambar Powder - 2 tbsp</li>
+                <li>Tamarind Paste - 1 tbsp</li>
+                <li>Mustard Seeds - 1 tsp</li>
+                <li>Curry Leaves - a few sprigs</li>
+                <li>Dry Red Chilies - 2</li>
+                <li>Salt - to taste</li>
+                <li>Oil - 1 tbsp</li>
+                <li>Water - 4 cups</li>
+            </ul>
+        </div>
+
+        <div class="recipe-item">
+            <h3>Steps to Prepare Rice Sambar</h3>
+            <ul class="steps">
+                <li>Wash rice and toor dal. Pressure cook rice and dal together with 3 cups of water for 3 whistles.</li>
+                <li>In a large pot, heat oil and add mustard seeds. Once they splutter, add curry leaves and dry red chilies.</li>
+                <li>Add chopped onions, tomatoes, carrots, potato, and green beans. Sauté for a few minutes.</li>
+                <li>Add 1 cup of water, tamarind paste, sambar powder, and salt. Mix well and let it cook for 10-15 minutes until vegetables are tender.</li>
+                <li>Once the rice and dal are cooked, mash them together and add them to the vegetable mixture.</li>
+                <li>Mix everything well and cook for an additional 5-10 minutes. Add more water if the consistency is too thick.</li>
+                <li>Serve hot with a side of papad or any chutney of your choice.</li>
+            </ul>
+        </div>
+
+        <div class="reci">
+            <a href="https://youtu.be/B-xRb7NHyMk" target="_blank">For More Information Click On this button</a>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">Back to Main Page</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2024 South Indian Cuisine. Crafted with care.
+    </footer>
+</body>
+</html>

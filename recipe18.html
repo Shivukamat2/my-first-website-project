@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chole Bhature</title>
+    <link rel="stylesheet" href="styles1.css">
+    
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #f9f9f9;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 1.5em 0;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        main {
+            margin: 2em auto;
+            max-width: 800px;
+            background: #292929;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding: 1.5em;
+        }
+
+        h2 {
+            color: #f4b41a;
+            border-bottom: 2px solid #f4b41a;
+            display: inline-block;
+            margin-bottom: 1em;
+        }
+
+        .recipe-item {
+            margin-bottom: 2em;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .recipe-item:hover {
+            transform: scale(1.02);
+            background-color: #3a3a3a;
+        }
+
+        .recipe-item h3 {
+            color: #81c784;
+            margin-bottom: 0.5em;
+        }
+
+        .ingredients, .steps {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients li, .steps li {
+            background-color: #3a3a3a;
+            padding: 0.8em;
+            margin: 0.5em 0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .ingredients li:hover, .steps li:hover {
+            background-color: #4caf50;
+            color: #1a1a1a;
+        }
+
+        .ingredients li::before {
+            content: "✔";
+            color: #4caf50;
+            margin-right: 1em;
+        }
+
+        iframe {
+            display: block;
+            margin: 2em auto;
+            width: 100%;
+            max-width: 720px;
+            height: 405px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            background: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+            font-size: 0.9em;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 2em;
+        }
+
+        .back-link a {
+            text-decoration: none;
+            color: #f4b41a;
+            font-weight: bold;
+            border: 1px solid #f4b41a;
+            padding: 0.5em 1em;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .back-link a:hover {
+            background-color: #f4b41a;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         Chole Bhature
+    </header>
+
+    <main>
+        <h2>Chole Bhature Recipe</h2>
+
+        <div class="recipe-item">
+            <h3>Ingredients for Chole</h3>
+            <ul class="ingredients">
+                <li>Chickpeas (Kabuli Chana) - 1 cup</li>
+                <li>Onion - 1 large, finely chopped</li>
+                <li>Tomato - 2 large, finely chopped</li>
+                <li>Ginger-Garlic Paste - 1 tbsp</li>
+                <li>Green Chilies - 2, finely chopped</li>
+                <li>Chole Masala - 1 tbsp</li>
+                <li>Red Chili Powder - 1 tsp</li>
+                <li>Coriander Powder - 1 tsp</li>
+                <li>Turmeric Powder - 1/2 tsp</li>
+                <li>Salt - to taste</li>
+                <li>Oil - for cooking</li>
+                <li>Fresh Coriander Leaves - for garnish</li>
+                <li>Lemon Juice - 1 tbsp</li>
+            </ul>
+        </div>
+
+        <div class="recipe-item">
+            <h3>Ingredients for Bhature</h3>
+            <ul class="ingredients">
+                <li>All-purpose Flour (Maida) - 2 cups</li>
+                <li>Semolina (Sooji) - 2 tbsp</li>
+                <li>Yogurt - 1/4 cup</li>
+                <li>Sugar - 1 tsp</li>
+                <li>Baking Soda - 1/2 tsp</li>
+                <li>Salt - to taste</li>
+                <li>Warm Water - as required</li>
+                <li>Oil - for frying</li>
+            </ul>
+        </div>
+
+        <div class="recipe-item">
+            <h3>Steps to Prepare Chole</h3>
+            <ul class="steps">
+                <li>Soak the chickpeas overnight in water. Drain and set aside.</li>
+                <li>Heat oil in a pressure cooker and sauté onions, ginger-garlic paste, and green chilies until golden brown.</li>
+                <li>Add chopped tomatoes and cook until soft. Add chole masala, red chili powder, coriander powder, turmeric, and salt. Cook the masala for 2-3 minutes.</li>
+                <li>Add the soaked chickpeas and water. Pressure cook for 4-5 whistles or until the chickpeas are soft and tender.</li>
+                <li>Once done, add lemon juice and garnish with fresh coriander leaves. Set aside.</li>
+            </ul>
+        </div>
+
+        <div class="recipe-item">
+            <h3>Steps to Prepare Bhature</h3>
+            <ul class="steps">
+                <li>In a bowl, mix all-purpose flour, semolina, yogurt, sugar, baking soda, and salt.</li>
+                <li>Gradually add warm water and knead into a smooth dough. Cover and let it rest for 1 hour.</li>
+                <li>Divide the dough into small portions and roll each into a ball. Roll out each ball into a round shape, about 5-6 inches in diameter.</li>
+                <li>Heat oil in a deep frying pan. Fry each bhatura until golden and puffed up on both sides.</li>
+                <li>Drain on paper towels and serve hot with the chole.</li>
+            </ul>
+        </div>
+
+        <div class="reci">
+            <a href="https://youtu.be/QbyXsYOTJD4" target="_blank">For More Information Click On this button</a>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">Back to Main Page</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2024 Indian Cuisine Recipes. Crafted with care.
+    </footer>
+</body>
+</html>
